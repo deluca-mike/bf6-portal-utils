@@ -322,6 +322,7 @@ Available event types include:
     - _Portal Gadget:_ `OnPortalGadgetAimStart`, `OnPortalGadgetAimStop`, `OnPortalGadgetFireStart`, `OnPortalGadgetFireStop`, `OnPortalGadgetLaserToggle`
     - _Raycasting:_ `OnRayCastHit`, `OnRayCastMissed`
     - _Spawners:_ `OnSpawnerSpawned`
+    - _Spatial Objects:_ `OnSpatialObjectDestroyed`
     - _Map Specific:_ `OnGolmudTrainStopped`
 
 </ai>
