@@ -93,6 +93,7 @@ declare namespace EventsTypes {
         readonly OnRayCastMissed: typeof OnRayCastMissed;
         readonly OnRevived: typeof OnRevived;
         readonly OnRingOfFireZoneSizeChange: typeof OnRingOfFireZoneSizeChange;
+        readonly OnSpatialObjectDestroyed: typeof OnSpatialObjectDestroyed;
         readonly OnSpawnerSpawned: typeof OnSpawnerSpawned;
         readonly OnTimeLimitReached: typeof OnTimeLimitReached;
         readonly OnVehicleDestroyed: typeof OnVehicleDestroyed;
@@ -245,6 +246,7 @@ declare class EventsImplementation {
         readonly OnRayCastMissed: typeof OnRayCastMissed;
         readonly OnRevived: typeof OnRevived;
         readonly OnRingOfFireZoneSizeChange: typeof OnRingOfFireZoneSizeChange;
+        readonly OnSpatialObjectDestroyed: typeof OnSpatialObjectDestroyed;
         readonly OnSpawnerSpawned: typeof OnSpawnerSpawned;
         readonly OnTimeLimitReached: typeof OnTimeLimitReached;
         readonly OnVehicleDestroyed: typeof OnVehicleDestroyed;
@@ -403,6 +405,7 @@ export declare function OnRayCastHit(player: mod.Player, point: mod.Vector, norm
 export declare function OnRayCastMissed(player: mod.Player): void;
 export declare function OnRevived(revivedPlayer: mod.Player, revivingPlayer: mod.Player): void;
 export declare function OnRingOfFireZoneSizeChange(ringOfFire: mod.RingOfFire, number: number): void;
+export declare function OnSpatialObjectDestroyed(eventNumber: number): void;
 export declare function OnSpawnerSpawned(player: mod.Player, spawner: mod.Spawner): void;
 export declare function OnTimeLimitReached(): void;
 export declare function OnVehicleDestroyed(vehicle: mod.Vehicle): void;

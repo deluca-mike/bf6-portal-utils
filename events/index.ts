@@ -2,7 +2,7 @@ import { CallbackHandler } from '../callback-handler/index.ts';
 import { Logging } from '../logging/index.ts';
 import { Timers } from '../timers/index.ts';
 
-// version: 1.8.0
+// version: 1.9.0
 
 /**
  * Priority levels for event handlers.
@@ -99,6 +99,7 @@ namespace EventsTypes {
         OnRayCastMissed,
         OnRevived,
         OnRingOfFireZoneSizeChange,
+        OnSpatialObjectDestroyed,
         OnSpawnerSpawned,
         OnTimeLimitReached,
         OnVehicleDestroyed,
@@ -763,6 +764,10 @@ export function OnRevived(revivedPlayer: mod.Player, revivingPlayer: mod.Player)
 
 export function OnRingOfFireZoneSizeChange(ringOfFire: mod.RingOfFire, number: number): void {
     Events.OnRingOfFireZoneSizeChange.trigger(ringOfFire, number);
+}
+
+export function OnSpatialObjectDestroyed(eventNumber: number): void {
+    Events.OnSpatialObjectDestroyed.trigger(eventNumber);
 }
 
 export function OnSpawnerSpawned(player: mod.Player, spawner: mod.Spawner): void {
